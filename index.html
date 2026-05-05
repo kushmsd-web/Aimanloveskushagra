@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Aiman ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    transition: 0.5s;
+}
+
+.container {
+    margin-top: 120px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #ff4d6d;
+    color: white;
+}
+
+button:hover {
+    background-color: #e63950;
+}
+
+#message {
+    display: none;
+    margin-top: 50px;
+    font-size: 20px;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="questionBox">
+    <h1>Aiman, will you be mine? ❤️</h1>
+
+    <button onclick="showLove()">Yes ❤️</button>
+    <button onclick="showLove()">You can't say no 😏</button>
+</div>
+
+<div id="message">
+    <h1>❤️ For You Aiman ❤️</h1>
+
+    <p>
+    I don’t know the perfect words,  
+    but I know one thing for sure…  
+
+    I like you, I care about you,  
+    and I want you in my life.  
+
+    Every moment with you feels different,  
+    and honestly… I just want us ❤️  
+    </p>
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("questionBox").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
